@@ -1,8 +1,8 @@
 {
   "sourceRepository": "huang1988pioneer/fengbroaisupabase",
   "schema": "public",
-  "startedAt": "2026-10-30T06:22:51.468Z",
-  "finishedAt": "2026-10-30T06:23:11.699Z",
+  "startedAt": "2026-11-29T10:57:52.308Z",
+  "finishedAt": "2026-11-29T10:58:01.444Z",
   "tableCount": 12,
   "totalRows": 476,
   "tables": [
@@ -82,9 +82,9 @@
   "cronSupabase": {
     "table": "CronSupabase",
     "timezone": "Asia/Taipei",
-    "hour": 14,
+    "hour": 18,
     "action": "delete",
-    "localTime": "2026-10-30T14-22-51",
+    "localTime": "2026-11-29T18-57-52",
     "deletedCount": 0
   }
 }
