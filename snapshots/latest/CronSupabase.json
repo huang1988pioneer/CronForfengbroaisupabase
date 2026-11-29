@@ -1,23 +1,8 @@
 {
   "table": "CronSupabase",
   "schema": "public",
-  "count": 2,
-  "fetchedRows": 2,
-  "capturedAt": "2026-11-28T21:16:42.340Z",
-  "rows": [
-    {
-      "id": "76ffcccf-0022-43ff-8331-0e9efccef4ee",
-      "name": "cron-2026-11-28T21-31-47",
-      "note": "Written at odd hour 21 (Asia/Taipei) run 2026-11-28T13-31-47-160Z",
-      "created_at": "2026-11-28T13:31:48.491733+00:00",
-      "updated_at": "2026-11-28T13:31:48.491733+00:00"
-    },
-    {
-      "id": "245288a9-e759-4d6a-a123-e53118364dc5",
-      "name": "cron-2026-11-29T05-16-33",
-      "note": "Written at odd hour 5 (Asia/Taipei) run 2026-11-28T21-16-33-738Z",
-      "created_at": "2026-11-28T21:16:34.992332+00:00",
-      "updated_at": "2026-11-28T21:16:34.992332+00:00"
-    }
-  ]
+  "count": 0,
+  "fetchedRows": 0,
+  "capturedAt": "2026-11-29T02:35:56.126Z",
+  "rows": []
 }
