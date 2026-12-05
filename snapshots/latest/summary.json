@@ -1,10 +1,10 @@
 {
   "sourceRepository": "huang1988pioneer/fengbroaisupabase",
   "schema": "public",
-  "startedAt": "2026-12-05T01:18:48.467Z",
-  "finishedAt": "2026-12-05T01:18:58.883Z",
+  "startedAt": "2026-12-05T09:44:13.617Z",
+  "finishedAt": "2026-12-05T09:44:27.515Z",
   "tableCount": 12,
-  "totalRows": 477,
+  "totalRows": 478,
   "tables": [
     {
       "name": "article",
@@ -32,8 +32,8 @@
     },
     {
       "name": "CronSupabase",
-      "count": 1,
-      "fetchedRows": 1,
+      "count": 2,
+      "fetchedRows": 2,
       "file": "CronSupabase.json"
     },
     {
@@ -82,15 +82,15 @@
   "cronSupabase": {
     "table": "CronSupabase",
     "timezone": "Asia/Taipei",
-    "hour": 9,
+    "hour": 17,
     "action": "insert",
-    "localTime": "2026-12-05T09-18-48",
+    "localTime": "2026-12-05T17-44-13",
     "inserted": {
-      "id": "9ab9dcb9-eb92-4e32-9d06-132eb896b2e0",
-      "name": "cron-2026-12-05T09-18-48",
-      "note": "Written at odd hour 9 (Asia/Taipei) run 2026-12-05T01-18-48-467Z",
-      "created_at": "2026-12-05T01:18:49.60911+00:00",
-      "updated_at": "2026-12-05T01:18:49.60911+00:00"
+      "id": "e8cddf43-bfce-4a30-a4d7-f690a05d2e86",
+      "name": "cron-2026-12-05T17-44-13",
+      "note": "Written at odd hour 17 (Asia/Taipei) run 2026-12-05T09-44-13-617Z",
+      "created_at": "2026-12-05T09:44:14.896819+00:00",
+      "updated_at": "2026-12-05T09:44:14.896819+00:00"
     }
   }
 }
