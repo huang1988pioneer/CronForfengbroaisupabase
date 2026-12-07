@@ -1,8 +1,16 @@
 {
   "table": "CronSupabase",
   "schema": "public",
-  "count": 0,
-  "fetchedRows": 0,
-  "capturedAt": "2026-12-07T08:55:41.154Z",
-  "rows": []
+  "count": 1,
+  "fetchedRows": 1,
+  "capturedAt": "2026-12-07T23:14:16.141Z",
+  "rows": [
+    {
+      "id": "887b8e2f-caca-49a6-84ad-4a628c529818",
+      "name": "cron-2026-12-08T07-14-07",
+      "note": "Written at odd hour 7 (Asia/Taipei) run 2026-12-07T23-14-07-122Z",
+      "created_at": "2026-12-07T23:14:08.395674+00:00",
+      "updated_at": "2026-12-07T23:14:08.395674+00:00"
+    }
+  ]
 }
