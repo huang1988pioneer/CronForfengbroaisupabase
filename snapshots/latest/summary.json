@@ -1,10 +1,10 @@
 {
   "sourceRepository": "huang1988pioneer/fengbroaisupabase",
   "schema": "public",
-  "startedAt": "2026-12-09T06:05:28.355Z",
-  "finishedAt": "2026-12-09T06:05:49.086Z",
+  "startedAt": "2026-12-09T21:37:55.230Z",
+  "finishedAt": "2026-12-09T21:38:05.656Z",
   "tableCount": 12,
-  "totalRows": 476,
+  "totalRows": 477,
   "tables": [
     {
       "name": "article",
@@ -32,8 +32,8 @@
     },
     {
       "name": "CronSupabase",
-      "count": 0,
-      "fetchedRows": 0,
+      "count": 1,
+      "fetchedRows": 1,
       "file": "CronSupabase.json"
     },
     {
@@ -82,9 +82,15 @@
   "cronSupabase": {
     "table": "CronSupabase",
     "timezone": "Asia/Taipei",
-    "hour": 14,
-    "action": "delete",
-    "localTime": "2026-12-09T14-05-28",
-    "deletedCount": 0
+    "hour": 5,
+    "action": "insert",
+    "localTime": "2026-12-10T05-37-55",
+    "inserted": {
+      "id": "241397ba-3525-4177-ba19-0db608855378",
+      "name": "cron-2026-12-10T05-37-55",
+      "note": "Written at odd hour 5 (Asia/Taipei) run 2026-12-09T21-37-55-230Z",
+      "created_at": "2026-12-09T21:37:56.538792+00:00",
+      "updated_at": "2026-12-09T21:37:56.538792+00:00"
+    }
   }
 }
